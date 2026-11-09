@@ -1,6 +1,6 @@
 {
   "name": "@openasy/attack-simulation-agent",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "private": true,
   "description": "OpenAsy Attack Simulation agent: on a host you allow, it runs only the benign tests from its own built-in pack, asked for by pack id, refuses anything else, cleans up, and reports the result.",
   "license": "AGPL-3.0-only",

@@ -9,7 +9,7 @@
 # with a reason. The agent needs the token once and keeps its own secret afterwards.
 services:
   attack-simulation-agent:
-    image: ghcr.io/openasy/attack-simulation-agent:0.1.0 # always the same version as attack-simulation
+    image: ghcr.io/openasy/attack-simulation-agent:0.1.1 # always the same version as attack-simulation
     restart: unless-stopped
     read_only: true
     cap_drop: [ALL]
