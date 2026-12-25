@@ -3,7 +3,7 @@
 # The agent needs no tool of its own: it runs the benign tests of its own built-in pack with Node and the usual host
 # programs (whoami, uname, id). Debian slim rather than distroless, as for the other agents, so those programs are
 # present. The agent has no runtime dependencies: Node runs the TypeScript sources directly.
-FROM node:26.12.0-trixie-slim
+FROM node:26.15-trixie-slim
 RUN rm -rf /usr/local/lib/node_modules/npm /usr/local/bin/npm /usr/local/bin/npx /opt/yarn* /usr/local/bin/yarn* \
   && mkdir -p /data && chown node:node /data && chmod 0700 /data
 WORKDIR /app
